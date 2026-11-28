@@ -217,7 +217,7 @@ Powerful dwarven combatant from House IcePeak. Formed a bond with Tidus during t
 | **The Abbot** | Revealed angelic wings and then a fallen, corrupted form. He created Vasilka and offered his own explanation of her role in breaking Strahd's curse; he also gave leads against Strahd. | Ch.24 | Disappeared; whereabouts unknown |
 | **Vasilka** | The Abbot's creation, assembled from bodies and educated in the arts; he intended her for his plan concerning Strahd. | Ch.24 | Alive; future uncertain |
 | **Saint Marcovia and Clovin** | Marcovia's spirit entered Dorotea and wounded Strahd with a sword that is not the Sun Sword. Clovin, a two-headed servant, attempted to light the cemetery ritual; Vermilion identified him as her captor and shot him. | Ch.24 | Marcovia's spirit departed; Clovin dead |
-| **Malacor** | Contacted Zacarías through an apparent planar breach, learning of the Last Drop and Nixira while misunderstanding her relationship to Zacarías. | Ch.24 | Off-screen after the contact |
+| **Malacor** | Contacted Zacarías through an apparent planar breach, learning of the Last Drop and Nixira; Zacarías's mental defences led Malacor to believe she is his new patron. | Ch.24 | Off-screen after the contact |
 
 ---
 

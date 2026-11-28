@@ -165,7 +165,7 @@ Still grieving Malakim, placed the returned soul fragment in the witches' grimoi
 
 ## Chapter 24 — The Abbey Falls
 
-An encounter with Malacor allowed his former mentor to probe his mind and learn of the Last Drop and Nixira, though Malacor misunderstood her relationship to Zacarías. At the abbey, took a lion-shaped ring of regeneration from Saint Marcovia's altar. A raven-beaked, spider-headed creature attacked him at the well; Nixira drove it back and the ring healed some wounds.
+An encounter with Malacor allowed his former mentor to probe his mind and learn of the Last Drop and Nixira, though his mental defences led Malacor to believe she was his new patron. At the abbey, took a lion-shaped ring of regeneration from Saint Marcovia's altar. A raven-beaked, spider-headed creature attacked him at the well; Nixira drove it back and the ring healed some wounds.
 
 Helped open the hidden prison, freeing Dorotea and Vermilion. After Strahd struck Dorotea through the head, Zacarías fought five spawn with Esmeralda's help and brought her body and Marcovia's sword inside. Dorotea was dead; an exceptionally powerful resurrection was only a possible hope.
 

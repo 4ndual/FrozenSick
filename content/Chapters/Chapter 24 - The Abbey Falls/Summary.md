@@ -16,7 +16,7 @@ The travelers pass through a gate in a wall of bones, and it closes behind them 
 
 Tidus reveals that he has been studying magic. He summons a lemur and conjures a floating disk to help carry the party. The forest answers with moving branches, darkness and strange encounters. A giant spider retreats after Nixira pulls the lemur away from its burrow; a tempting golden cup draws Nixira into a terrifying vision, from which Tidus wakes her. A suit of armor gives the party flashes of distant people and places before crumbling. A supposed flight of stone steps proves to be a great serpent.
 
-Nixira sees five familiar children burn in a vision, and one of her golden marks turns black. Zacarías encounters his former mentor Malacor through an apparent planar breach. The contact allows Malacor to probe his mind and learn of the Last Drop and Nixira, although he mistakes the nature of her relationship to Zacarías.
+Nixira sees five familiar children burn in a vision, and one of her golden marks turns black. Zacarías encounters his former mentor Malacor through an apparent planar breach. The contact allows Malacor to probe his mind and learn of the Last Drop and Nixira, although he mistakenly believes she is Zacarías's new patron.
 
 **Behind the Abbey Walls**
 
@@ -46,7 +46,7 @@ Tidus races toward the cemetery with Vermilion and Dorotea on his disk. Esmerald
 
 In the cemetery Tidus sees the two-headed servant Clovin heading for the ritual candles with a torch. Tidus calls on Saint Marcovia, and her spirit enters Dorotea. Armed with a sword, Marcovia goes to fight Strahd. Vermilion warns that lighting the candles will profane the cemetery and raise its dead; she shoots Clovin, who had imprisoned her. Despite Tidus's attempt to stop the fire, the candles ignite and undead rise from the graves.
 
-Nixira and Zacarías try to admit the abbot through a warded door. When Nixira finally grants him passage, his lost grace and corruption become visible: the being who had appeared angelic transforms into a fallen, demonic figure. Outside, Marcovia cuts Strahd's neck, but he drives his weapon through Dorotea's head. Marcovia's spirit leaves Dorotea and tells Tidus that the sword can truly hurt the vampire. Dorotea is lost, with only an exceptionally powerful resurrection suggested as a possible hope.
+Nixira and Zacarías try to admit the abbot through a warded door. When Nixira finally grants him passage, his lost grace and corruption become visible: the being who had appeared angelic transforms into a fallen, demonic figure. Outside, Marcovia cuts Strahd's neck, but he drives his weapon through Dorotea's head. Marcovia's spirit leaves Dorotea and tells Tidus that the sword can truly hurt the vampire. Dorotea is lost, with only a sufficiently powerful casting of true resurrection suggested as a possible hope.
 
 Zacarías rushes out for Dorotea and the sword. Five vampire spawn tear and bite him, but with Esmeralda's help he cuts them down and brings Dorotea's body inside. Tidus and Vermilion fight through the undead and resist Strahd's attempts to charm them. Vermilion stabs him in the heart with a violin bow. Badly wounded, Strahd uses a heart-like magical device to escape toward his castle.
 
@@ -76,7 +76,7 @@ He says Marcovia's bones are in Ravenloft, and speaks of the Black Skull, Strahd
 - **Strahd retreats wounded** — He escapes toward his castle by means of a magical heart-like device.
 - **The abbey's protection fails** — The fallen abbot disappears and the shadows begin to emerge. Krezk's ruler takes responsibility for containing them.
 - **New leads remain** — The abbot points to Marcovia's bones in Ravenloft, the Black Skull, Strahd's tomb and a blood-associated temple. The party still lacks the principal relics.
-- **Malacor has learned of the party** — His contact with Zacarías reveals the Last Drop and Nixira, though his understanding of her is mistaken.
+- **Malacor has learned of the party** — His contact with Zacarías reveals the Last Drop and Nixira, though he mistakenly believes she is Zacarías's new patron.
 
 ---
 
@@ -86,7 +86,7 @@ He says Marcovia's bones are in Ravenloft, and speaks of the Black Skull, Strahd
 |-----------|-----------|-------|
 | **Tidus** | Alive | Revealed new magic, found Esmeralda and opened the prison with the others; helped Vermilion and Dorotea reach the cemetery. |
 | **Nixira** | Alive | Confronted the abbot, helped solve the prison and fought to protect the party. A golden mark turned black during a vision. |
-| **Zacarías** | Alive; injured | Took Marcovia's ring, recovered Dorotea and the sword, and survived the spawn attack. No drop to 0 HP is confirmed this session. |
+| **Zacarías** | Alive; injured | Took Marcovia's ring, recovered Dorotea and the sword, and survived the spawn attack. No drop to 0 HP is confirmed in these recordings. |
 
 ---
 
