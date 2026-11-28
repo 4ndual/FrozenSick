@@ -128,3 +128,57 @@ Tidus read his cards: the reading suggested an uncertain reprieve from death, as
 Helped open the five-spirit seal; his cobra became a wooden, flowering attachment at his stump, changing their bond. Hid inside Alfonso's armor on the descent and found seven apparently recent, blood-drained bodies in red robes.
 
 After the ritual summoned a creature, Alfonso held it back while the party fled. Zacarías used magic to carry the party farther away and fire against a barrage of bones. He slipped beneath James Buster to avoid a final blow; the horse survived badly wounded. No fall to 0 HP was confirmed.
+
+## Chapter 16 — The Cards in the Mist
+
+Received a flask of starlight from **Mordenkainen**, who helped him use it through his raven. Asked how to escape death; the wizard killed him and he immediately returned, explaining that his soul was divided between him and Malakín. The exact limits of that protection remain uncertain.
+
+At the Vistani camp, Zacarías was drugged and sexually assaulted. He recovered a dose of the substance afterward; his companions are not shown learning what happened. He found the matron's tent and later entered with the other founders. The matron warned him to beware the Hanged Man. He won a magically bonded horse and named him **Sombra**.
+
+## Chapter 17 — A Refuge Behind the Gates
+
+At St. Andral's in Vallaki, studied local rituals and a gravedigger saint who remembered the dead. Malakim scouted the cemetery and the cart of bodies, but an apparent guard magically restrained the raven; no release was shown.
+
+## Chapter 18 — The Broken Sanctuary
+
+Felt Malakim's distress as a captor resembling a guard, with feathers appearing, choked the familiar unconscious. During the cemetery attack Zacarías compelled a flying vampire spawn to scatter the ravens, was wounded by it and tried to save Milivoj. The boy transformed after being bitten and was later described as dead. Lucian appointed the party church inquisitors; Malakim's whereabouts remained unknown.
+
+## Chapter 19 — Blood at the Blue Water
+
+Asked the ravens to search for Malakim and intervened in the fight in Rictavio's trapped room. At the Blue Water Inn, Urwin Martikov revealed that Malakim was seriously ill and being cared for in the attic, with a reunion possible the following day. Rictavio revealed himself as **Rudolph van Richten**.
+
+## Chapter 20 — The Coffin Maker's House
+
+Malakim scouted again. A saber-toothed tiger pinned Zacarías until its handler called it off. At the coffin maker's house, an apparent Henry lured him into a workshop trap; fumes made him dizzy and Malakim unconscious. Iban Zarovich bit him, and Tidus freed him. Zacarías later fell to **0 HP** and was tended by Nixira; the precise recovery is unclear. The party escaped Vallaki.
+
+## Chapter 21 — The Mill of Lost Children
+
+Spoke with Muriel the cow and the donkeys, whose confusing account offered an uncertain lead about Dorotea and Vermilion near Krezk. Bargained with Morgana using a lycanthrope bone, then fought her as the rescue began. He tried to reach Malakim, but a hostile creature tore the familiar apart; Zacarías felt their bond break and a fragment of his soul return.
+
+## Chapter 22 — The Eye and the Fire
+
+Mourning Malakim, attacked the two disguised succubi with fire. One drained him until he fell; Nixira restored him to one hit point, and he finished the survivor. He fell again to the witch's animated floor; his subsequent recovery is not shown. Nixira covered Malakim's disintegrating body. Strahd later appeared in black fire with a new pet, but its identity is unknown.
+
+## Chapter 23 — The Empty Graves
+
+Still grieving Malakim, placed the returned soul fragment in the witches' grimoire. Used an illusion to conceal Nixira at Krezk's gate. The queen bound him in a blood pact to recover her child Ilia's bones by the full moon, warning that failure would bring a bestial transformation. The bones remained missing.
+
+## Chapter 24 — The Abbey Falls
+
+An encounter with Malacor allowed his former mentor to probe his mind and learn of the Last Drop and Nixira, though Malacor misunderstood her relationship to Zacarías. At the abbey, took a lion-shaped ring of regeneration from Saint Marcovia's altar. A raven-beaked, spider-headed creature attacked him at the well; Nixira drove it back and the ring healed some wounds.
+
+Helped open the hidden prison, freeing Dorotea and Vermilion. After Strahd struck Dorotea through the head, Zacarías fought five spawn with Esmeralda's help and brought her body and Marcovia's sword inside. Dorotea was dead; an exceptionally powerful resurrection was only a possible hope.
+
+## Chapter 25 — The Tower and the Pack
+
+Accepted responsibility for Héctor's dog **Nariz**, whose later condition is unknown. At Raven Pass, the naga's posthumous electrical explosion dropped Zacarías to **0 HP**; he was active again at the tower, though his return was not shown. His magical books were lost.
+
+A tower golem struck him down twice; Nixira brought him back through dangerous death magic. The ordeal permanently blinded his right eye, which turned white. Tidus lost a hand trying to recover the eye. The werewolf pack then captured the party.
+
+## Chapter 26 — The Wolf's Fang
+
+Solved a moon-phase puzzle during the trial and returned to his body. After the captives won their release, he took the **Tome of Strahd**; dark energy entered him and black branches appeared around his eyes. The curse's full effects remain uncertain. Tirium defeated Kiril as Tidus's champion, and Tidus became alpha of the pack.
+
+## Chapter 27 — The Castle Divides
+
+At Ravenloft, discovered a hidden opening behind the dining-room organ. The chapel guardian did not accept his offer to claim its guarded treasure. Esmeralda pulled him clear of animated gargoyles and led him through a secret passage; he later read the steward's supply inventory and sent a bat to scout. The party remained divided within the sealed castle.

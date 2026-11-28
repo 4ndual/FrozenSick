@@ -189,3 +189,41 @@ Spirits trapped beneath the volcanic lake under the demon's lair. Their full rol
 ### The Durst House Ritual — Chapter 15
 
 Notes in the cult's quarters describe a ritual requiring forty souls to summon a voracious creature called Strahd's astral stomach. The party reached the ritual chamber as the summoning was completed and escaped the creature. Forty is the ritual's stated requirement, not a verified count of deaths.
+
+---
+
+## Barovian Lore — Chapters 16–27
+
+### The Cards and Strahd's Weaknesses
+
+The Vistani matron's reading offered leads, not certainties: Strahd's book at Mother Night's feet, a holy symbol linked to a tomb Strahd guards, and the Sun Sword in a chapel of stained glass. She predicted a double wedding and blood, said only a married Tidus could wield the sword, warned Zacarías about the Hanged Man, and said Nixira could reopen the bridge from Barovia. An ally's name and other clues remained indistinct.
+
+The unstable wizard Mordecai spoke of Strahd's body in a coffin, sunlight and radiant power, and genuine and false relics; his failing memory left the number of relics and the seal on Barovia uncertain. He offered to teach planar travel if his grimoire were recovered, subject to costly materials and preparation. He also attributed Zacarías's return from death to a soul divided between him and Malakim, without establishing its limits. Rudolph van Richten later shared his own reports and theories about Strahd and his forces; they are not independent proof of every claimed weakness.
+
+### Saints and Sanctuary
+
+At St. Andral's, worshippers honor both the Morninglord and Mother Night. One saint was remembered as a gravedigger who preserved the dead's names and said a second death occurs when nobody remembers a person; another protected sleeping children. Lucian called a defaced wolf-associated figure Mother Night's daughter. The party learned that infection or necrosis alone would not make the dead ghouls without necromantic intervention.
+
+Lucian claimed St. Andral's buried bones and an undefiled chapel protected it from Strahd. He warned that illusion or concealment magic could burn its user on the grounds and claimed a willing living saint could restore the protection. The bones were stolen and undead breached the grounds; neither proposed remedy was demonstrated there.
+
+The abbot said Saint Marcovia's bones were in Ravenloft, and offered the Black Skull, Strahd's tomb and a blood-associated temple as leads. Marcovia's spirit entered Dorotea and wounded Strahd with her sword; the sword is not the Sun Sword. The abbot's account of Vasilka and his plan to break Strahd's curse remains his own theory.
+
+### Time, Dreams and the Witches' Eye
+
+A young archer claimed that time passes differently inside and outside Barovia; his account does not settle the rate. At Old Bonegrinder, a book described hallucinatory dream pastries made with the essence of pure souls. Nearby marked stones bore places and family symbols; the party interpreted their moving point as a tracker for Strahd.
+
+The witches' crystal eye allowed remote watching and protected the witches from death while intact. Nixira smashed it. The witch's mist was an extension of her, not a hiding place from her.
+
+### The Moon Trial and the Pack
+
+At Mother Night's altar, the captives underwent a shared dreamlike trial of individual puzzles and sacrifice. Tidus chose to risk himself for Nixira; the voice declared the group had passed. The Tome of Strahd was recovered, and dark branches appeared around Zacarías's eyes when he took it. Skinnis said the werewolves descended from Barovia's original druids and that their transformation was once natural rather than a curse; this remains his account.
+
+### Raven Pass and Ravenloft
+
+The party associated the waters at Raven Pass with forgetting and experienced possessions disappearing during the fight. Esmeralda recounted that an archmage built the hunter's tower, served Strahd, became a lich and challenged him; this is her account.
+
+Zuleika described Ravenloft as serving Strahd, with its passages responding to his attention. In the jeweled chapel, an armored guardian described itself as a memory of an earlier hero who challenged Strahd and guarded treasure for someone worthy of ending him; that history rests on the guardian's account.
+
+### Reports from Vallaki
+
+Refugee Rosalín described the dead rising, vampire creatures and werewolves attacking Vallaki, and a great creature breaking through. She reported Lucian fighting and suffering a horrific injury; his ultimate fate was not established by her account.

@@ -451,3 +451,63 @@ A map found on the concealed floor depicts a bat-shaped valley named Barovia, wi
 **Chapter(s):** 12–15
 
 Beneath the house, the party found passages, signs of a community, Rose and Thorn's crypts, cult quarters and a ritual chamber. They burned the children's remains and escaped a summoned creature through the kitchen hatch. Alfonso's armor was destroyed delaying it; James Buster escaped badly injured. After the party got outside, the house rose and moved away amid mist and a purple dimensional effect. The creature was not shown defeated.
+
+---
+
+## Locations and Updates — Chapters 16–27
+
+### The Road and the Vistani Camp
+
+**Location:** Barovia; the camp's exact location is unconfirmed  
+**Chapter(s):** 16
+
+The road passes a dead raven-shaped tree with a broken hanging rope. Tidus saw an unexplained figure there. At a Vistani camp, a powerful illusion concealed the rain and created a feeling of wellbeing. The party planned to continue to Vallaki.
+
+### Vallaki and St. Andral's Church
+
+**Type:** Guarded town and sanctuary  
+**Chapter(s):** 17–20, 23
+
+Vallaki has guarded gates, barricaded streets and patrols. St. Andral's grounds include a palisade, cemetery, well and older chapel. Tidus found the visible protective effect to be an illusion; Lucian separately claimed that the buried bones and an undefiled chapel kept Strahd away. Milivoj sold the bones to the coffin maker, and undead subsequently breached the cemetery. The church was barricaded; no one inside was reported killed. Ireena Kolyana's intended refuge was no longer assured.
+
+The party fled Vallaki after the battle at the coffin maker's house. Rosalín later described a catastrophic night of undead, vampire and werewolf attacks and the flight of her family; her account does not establish every detail. *(Update to Chapters 13–14: the party reached Vallaki in Chapter 17.)*
+
+### The Blue Water Inn and the Coffin Maker's House
+
+**Location:** Vallaki  
+**Chapter(s):** 19–20
+
+Danika and Urwin Martikov run the Blue Water Inn, whose roof was crowded with ravens. Urwin offered the party its family room and the inn as a base. A bestial vampire spawn was destroyed there.
+
+The reinforced coffin maker's house had shuttered windows, coffins and an altar of blood associated with an exchange ritual. A man freed from a coffin said vampires had used a shapeshifter and stolen the church bones. The party did not recover them before escaping by wagon.
+
+### Old Bonegrinder
+
+**Type:** Mill and guarded property  
+**Chapter(s):** 21–23
+
+The mill had magically enhanced crops, ample stores, ovens and a concealed upper room containing children's remains and captives. A transparent protective dome kept monsters outside; an arrangement of marked stones showed a moving point the party thought tracked Strahd. After Nixira destroyed the witches' eye and the witch and two succubi fell, the rescued girl brought her father's book and the damaged dome was repaired. The party accepted guardianship of her and responsibility for administering the property, not an established unconditional title. She was later sent toward Vallaki; her arrival is not shown.
+
+### Krezk and the Abbey of the Sun
+
+**Type:** Walled village, lake and abbey  
+**Chapter(s):** 23–24
+
+Krezk stands on a plateau where sunlight initially reaches the village and abbey. Its guards enforce quarantine; refugees camp outside. The town has a barter market, a holy lake, a cemetery and an abbey approach. At the evening bells clouds returned, accompanied by disturbing sounds of uncertain origin. Ilia's coffin and five other examined coffins were empty.
+
+A cursed forest and a gate in a wall of bones lead to the Abbey of the Sun. The abbey contains a cemetery, a shadow-filled hospital and a concealed, trapped prison where Vermilion and Dorotea were held. Ritual candles were lit despite the party's efforts, profaning the cemetery and raising its dead. After Strahd's attack and the fallen abbot's disappearance, the hospital's containment failed; Krezk's ruler assumed responsibility for containing the abbey.
+
+### Raven Pass, the Hunter's Tower and the Werewolf Den
+
+**Chapter(s):** 25–26
+
+At Raven Pass a bridge was trapped in mist and broken during a fight with a naga and two hydras; the local waters were associated with loss and forgetting. Esmeralda led the party across the lake to the hunter's tower. A locked carriage, movement puzzle, golems, trapped stairs and a questioning suit of armor guarded the tower. After the summit battle, a werewolf pack assaulted it and captured the party.
+
+The pack's den lies beneath the well at Saint Markovia. It contains an altar of Mother Night, an underground lake with a spider-like creature and eggs, and a challenge circle. The party passed a lunar trial there and recovered the Tome of Strahd; a moonbeam escaped through a mountain crack.
+
+### Castle Ravenloft
+
+**Type:** Strahd von Zarovich's castle  
+**Chapter(s):** 27
+
+Strahd's invitation opened the gate, but a purple barrier then sealed entry and escape while battlefield dead rose outside. Explored areas include gardens, a dining room with a concealed passage behind the organ, a jeweled chapel, flooded passages, servants' quarters and a temple of the von Zarovich ancestors. A guardian refused Esmeralda and Zacarías access to the chapel's treasure. The party is separated inside; Nixira and Zuleika face Strahd's general, and that confrontation remains unresolved.

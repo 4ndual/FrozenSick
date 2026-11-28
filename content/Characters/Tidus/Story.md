@@ -113,3 +113,57 @@ On the concealed floor, fired a burning crossbow bolt into the magical darkness.
 Carefully brushed dust from a fragile page with a feather, allowing the party to read its warning and promise before it disintegrated. Rose and Thorn described a young person with a faint connection to Tidus who apparently escaped an earlier party; the relationship remains unknown.
 
 Found the children's crypts and helped investigate them. Their remains were burned, beginning but not completing their release. After Alfonso held off the summoned creature, Tidus helped turn aside a barrage of bones as the party escaped with the injured James Buster.
+
+## Chapter 16 — The Cards in the Mist
+
+The unstable wizard **Mordenkainen** gave Tidus a monocle that reveals magic and offered to teach him planar travel if his grimoire is recovered, warning of costly and exacting preparations. At a raven-shaped tree, Tidus saw an apparition resembling himself or perhaps his son; its identity remains unknown. His monocle revealed rain beneath the Vistani camp's illusory fair weather.
+
+At the matron's reading, Tidus unknowingly altered the draw by removing a card. She predicted that only he could wield the Sun Sword, and only if married; the prophecy is not established fact.
+
+## Chapter 17 — A Refuge Behind the Gates
+
+At St. Andral's in Vallaki, exposed the visible protective barrier as an illusion, collected well water and a leech, and experienced a vision at a defaced wolf-associated statue. Offered the gravedigger's son work. Father Lucian said the boy needed time to arrange his departure, discussed the church's protection and Ireena Kolyana's proposed refuge, and gave Tidus *The History of the Light*.
+
+## Chapter 18 — The Broken Sanctuary
+
+Welcomed **Milivoj** provisionally into the guild, then learned he had sold the chapel bones to the coffin maker. Warned Lucian, whose infernal disguise was exposed. During the cemetery attack, a hostile influence made Tidus shoot Lucian. Milivoj was bitten, transformed and later described as dead; the final blow is unclear. The party became church inquisitors and sought the missing bones.
+
+## Chapter 19 — Blood at the Blue Water
+
+Danika Martikov described a younger pointed-eared man resembling Tidus who had worked with a coffin maker; his identity remained uncertain. Tidus noticed a purple trace near a Wachter brother but had no proof linking him to the church attack. At the Blue Water Inn, he triggered Rictavio's room trap and fought him before the hunter was revealed as **Rudolph van Richten**. Ireena and Ismark were badly hurt in the confusion.
+
+## Chapter 20 — The Coffin Maker's House
+
+Met a young archer who resembled him and discussed Vermilion and differing passage of time in Barovia; their relationship was not yet confirmed. Objected to the hunter's tiger being trained against Vistani and obtained silver arrows. At the coffin maker's house, fought vampires and broke through a wall to free Zacarías from Iban Zarovich. Tidus fell in the battle and escaped Vallaki with the party after Ismark's death; the bones remained missing.
+
+## Chapter 21 — The Mill of Lost Children
+
+Examined a magical stone tracker that the party believed followed Strahd and uncovered a buried man whose account described his daughters' fate. Freed a captive girl from the mill, shielded her from an explosion and carried her down. The fight continued.
+
+## Chapter 22 — The Eye and the Fire
+
+Protected the girl, aided Zacarías and fought the succubi and the witch. The witch's explosion knocked him unconscious, but he survived. The girl's father's book helped repair the mill's protection; the party accepted responsibility for her care and the property's administration.
+
+## Chapter 23 — The Empty Graves
+
+Scouted refugee camps and brought a woman bitten by a werewolf into Krezk for help; a cure was not shown. Traded dream potion for armor and discussed possible distribution and an exchange of mill food for holy water, without completing a delivery. Urged investigation of the abbey but cautioned that empty graves did not prove who took the bodies.
+
+## Chapter 24 — The Abbey Falls
+
+Revealed he had studied magic, summoning a lemur and a floating disk. Explored the abbey, found an unopened magical scroll and met **Esmeralda d'Avenir**. Helped open the hidden prison and carry Vermilion and Dorotea to the cemetery. Saint Marcovia's spirit entered Dorotea and wounded Strahd von Zarovich, but he killed Dorotea and escaped wounded.
+
+*(Resolved — Chapter 24: Vermilion and Dorotea were found at the abbey; Vermilion survived, but Dorotea died. A powerful resurrection was only a possibility.)*
+
+## Chapter 25 — The Tower and the Pack
+
+At Raven Pass, his companion **Sabú** was swallowed by the naga; Sabú's fate remains unknown. At the tower, Tidus lost a hand trying to recover Zacarías's blinded eye and attached his whip to the stump. Saved his adopted son from a fall, but the hunter died. Werewolves captured the party and took them to their den.
+
+## Chapter 26 — The Wolf's Fang
+
+In the moon trial, tricked Nixira into taking the last route to safety, accepting the danger himself; his choice helped win the captives' release. A birthmark confirmed **Tirium** was his son. Tirium fought and killed Kiril as champion, and Tidus received the sacred fang and became alpha of the pack. He promised fair leadership and to look for the imprisoned Emil.
+
+*(Resolved — Chapter 26: Tirium's birthmark confirmed the relationship Tidus had doubted.)*
+
+## Chapter 27 — The Castle Divides
+
+Entered Castle Ravenloft with the allies as a barrier sealed the gate. Sent his owl to scout, fought shadows and rats, and killed a witch who had compelled Tirium to strike Ireena. Placed a barrel of gunpowder beneath a giant spider; it had not exploded when the session ended. The party remained separated inside the castle.

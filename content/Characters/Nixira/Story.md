@@ -92,3 +92,55 @@ On the concealed floor, helped find Tidus after armor struck him down and stabil
 Healed her companions and used flame to hold the armor at bay. After the five-spirit seal opened, her companion flowered and its remaining life was shortened. She comforted Thorn and vowed to protect and free him; a rose-and-thorn mark appeared on her.
 
 In the basement she found a map and ritual notes describing a forty-soul summoning. Rose and Thorn's remains were burned, but their souls were not yet free: Thorn said a purple gem must be destroyed at Strahd's altar. Nixira's shield broke protecting the party from flying bones during their escape.
+
+## Chapter 16 — The Cards in the Mist
+
+Accepted a watchful raven brooch from **Mordenkainen** and asked how to defeat Strahd von Zarovich. His fading recollection offered uncertain leads about a coffin, radiant power and relics. At the Vistani camp she sang for Simbad and earned a magically bonded horse. The matron predicted that Nixira could reopen the bridge out of Barovia; the prophecy's meaning remains uncertain.
+
+## Chapter 17 — A Refuge Behind the Gates
+
+At St. Andral's in Vallaki, found signs of a curse affecting the vegetation. Holy water reacted to her presence, and Father Lucian welcomed her while asking her to stay away from the sun altar's water. Promised a grieving mother to try to find her detained son, refusing money and land and accepting a lead instead.
+
+## Chapter 18 — The Broken Sanctuary
+
+Questioned Jeska with Tidus and learned how the chapel's secret word reached Milivoj. Stepped between Tidus and Lucian after the priest's infernal disguise was exposed, persuading him to listen. Fought and healed during the cemetery attack, including healing Lucian after a hostile presence made Tidus shoot him. At her request Lucian appointed the travelers church inquisitors to investigate the stolen bones.
+
+## Chapter 19 — Blood at the Blue Water
+
+Played a piercing flute note that helped ravens fight a swarm of bats. At the inn, healed Ireena Kolyana after a trap left her unconscious and bleeding, then put a vampire spawn to sleep so the defenders could destroy it. Rictavio was revealed as **Rudolph van Richten**.
+
+## Chapter 20 — The Coffin Maker's House
+
+Drew the Sage from a Deck of Many Things. Later, during the desperate fight with Iban Zarovich, received a vision identifying him as Strahd's nephew and giving cryptic guidance about Ireena's brother. Nixira stabbed the dying Ismark through the heart during the sequence in which the hunter banished Iban; the precise price of the card remains unclear. Ireena witnessed the killing and turned against the party, who fled Vallaki.
+
+## Chapter 21 — The Mill of Lost Children
+
+Spotted an old woman in the mill kitchen, then found children's remains and captives upstairs. Attacked a creature disguised as a boy that carried an eye-like object. Tidus rescued the girl; the battle remained in progress.
+
+## Chapter 22 — The Eye and the Fire
+
+Destroyed the witches' eye, ending the protection it gave them. Found and covered Malakim's disintegrating body, restored Zacarías after a succubus drained him, and finished the witch with fire. The girl recovered her father's book, helping repair the mill's protection; the party became her guardians and administrators of the property.
+
+## Chapter 23 — The Empty Graves
+
+Offered to improve the refugee Rosalín's family meal, but added dream potion at Zacarías's urging without the family's consent. Adults and children entered disturbing altered states; Nixira and the others left provisions and a warning, and the family's later condition is unknown.
+
+At Krezk's abbey garden, experienced frightening sensations and apparent transformations that eased outside the area; their cause remained unknown. Found Ilia's coffin empty. Dimitri pressed her against a blessed wall, burning her, before releasing her and apologizing.
+
+## Chapter 24 — The Abbey Falls
+
+On the cursed road, saw five familiar children burning in a vision, and one golden mark turned black. At the abbey, confronted the abbot and helped solve the hidden prison, revealing invisible writing and reading its inscription. Vermilion and Dorotea were freed, but Strahd killed Dorotea during the battle and escaped wounded. The abbot's fallen nature was revealed.
+
+*(Resolved — Chapter 24: Vermilion and Dorotea were found; Vermilion survived, while Dorotea was killed.)*
+
+## Chapter 25 — The Tower and the Pack
+
+Performed the movement sequence opening the hunter's tower. Braved its death magic to bring Zacarías back after a golem struck him down; he fell again and returned with his right eye permanently blinded. The party saved Tidus's adopted son but lost the hunter, then were captured by werewolves.
+
+## Chapter 26 — The Wolf's Fang
+
+Survived the moon trial after Tidus chose to put himself in danger rather than leave her behind. A voice warned that others knew of her and would come in two major moons. In the den, Anatolia entrusted her son **Luca** to Nixira, who promised to protect him and take him to Luney. Nixira healed Tirium after he defeated Kiril as Tidus's champion.
+
+## Chapter 27 — The Castle Divides
+
+Helped fight the shadows at Castle Ravenloft and explored with Zuleika. Her spider familiar scouted the passages before a tentacled creature destroyed it. Persuaded the steward that they were lost invited guests; he guided them to Strahd's general, who crossed two swords at her neck. The confrontation remained unresolved.

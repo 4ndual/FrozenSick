@@ -31,3 +31,11 @@ The major unresolved quest is still the destruction of the Golden Crown. Most ot
 - **Escape:** The party and injured James Buster escaped the Durst house. Alfonso, the allied armor, was destroyed delaying the summoned creature, which was not shown defeated. The house moved away.
 - **Children:** Rose and Thorn's remains were burned, beginning their release. They remain bound; Thorn said a purple gem must be destroyed at Strahd's altar.
 - **Unresolved:** The white-haired figure's identity and the summoned creature's fate are unknown.
+
+## Update After Chapter 27
+
+- **Immediate situation:** After a costly battle outside Castle Ravenloft, the party and allies entered under Strahd von Zarovich's invitation. A barrier seals the gate, the battlefield dead are rising, and the castle has divided the party. Nixira and Zuleika face Strahd's general; the confrontation is unresolved.
+- **Strahd's demands and relics:** His dinner image demanded a ritual involving Tatyana; Ireena Kolyana rejected his claim on her. The image was an illusion. The Tome of Strahd was recovered at Mother Night's altar, but cursed Zacarías. A chapel treasure remains guarded, and the Sun Sword has not been recovered.
+- **Sisters and companions:** Vermilion and Dorotea were freed from the abbey; Strahd killed Dorotea, and Vermilion survived. Ismark died during Iban's banishment; Ireena later joined the attack on Ravenloft. Iban was banished, not confirmed destroyed.
+- **Pack and promises:** Tirium defeated Kiril as Tidus's champion and Tidus became alpha. The party intends to find Emil; Nixira promised to take Luca to Luni. Zacarías's pact to recover Ilia's bones and the missing St. Andral's bones remain without established resolution.
+- **Continuing threads:** The Golden Crown, Rose and Thorn's release, the grimoire and planar-travel offer, Malakim's fate, the mill heir's safety, and earlier obligations remain open where no later resolution is shown.

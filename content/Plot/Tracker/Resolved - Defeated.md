@@ -27,3 +27,14 @@
 | **Escape the Durst house** | The party and James Buster escaped; the horse was badly injured. The summoned creature was not shown defeated. | Ch.15 |
 | **Five-spirit seal** | The party opened the sealed door, allowing them to reach Rose and Thorn, at a cost to their companions. The children remain bound. | Ch.15 |
 | **Alfonso's stand** | The allied armor was destroyed delaying the creature; the fate of its animating entity is unknown. | Ch.15 |
+| **Demonic nightmare** | Lucian overcame the presence that turned allies against one another with healing light. The flying spawn escaped. | Ch.18 |
+| **Blue Water Inn spawn** | The defenders destroyed the bestial vampire spawn. Olek's identification of it as Lucian remains unconfirmed. | Ch.19 |
+| **Coffin maker's vampire** | Tidus destroyed its heart and Nixira finished it with thunder magic. Iban was separately banished, not confirmed dead. | Ch.20 |
+| **Mill eye and attackers** | Nixira destroyed the protective eye; the witch and two succubi were defeated, and the mill's dome was repaired. | Ch.22 |
+| **Find Vermilion and Dorotea** | Both were freed from the abbey prison; Dorotea was subsequently killed by Strahd, and Vermilion survived. | Ch.24 |
+| **Abbey attackers** | Clovin died, and Zacarías and Esmeralda defeated five spawn attacking him. Strahd escaped wounded. | Ch.24 |
+| **Raven Pass ambush** | The naga and two hydras died; the naga's posthumous electrical blast injured the party. | Ch.25 |
+| **Tower vampire** | Tidus's adopted son struck the high-ranking vampire through the heart; the hunter was also killed. | Ch.25 |
+| **Moon trial and Kiril** | The captives survived the trial; Tirium defeated Kiril as champion, making Tidus alpha. Emil remains reportedly imprisoned. | Ch.26 |
+| **Tome of Strahd** | Recovered at Mother Night's altar; taking it cursed Zacarías. | Ch.26 |
+| **Ravenloft witch** | Tidus killed the witch who controlled Tirium. Strahd and the chapel guardian remain undefeated. | Ch.27 |

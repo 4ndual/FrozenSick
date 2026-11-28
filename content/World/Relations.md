@@ -181,3 +181,21 @@ flowchart TD
 | Chapter 6 | Nixira is cursed by the dwarf mother | Her social and spiritual burden deepens |
 | Chapter 6 | Zacarias loses his right hand to the stone invoker | That feud becomes personal and permanent |
 | Chapter 6 | Nixira aligns with Robinson and Bixira | Rebel ties strengthen |
+
+---
+
+## Barovia — Relationship Updates, Chapters 16–27
+
+| When | Event | Relationships formed, strained or changed |
+|------|-------|-------------------------------------------|
+| Chapter 16 | The Vistani captain recognizes the travelers | She says the camp owes them a favor for clearing a hidden vampire's route near the Dragon Scar. Her warning that Blinsky's dolls take owners' souls and emotions is her claim. |
+| Chapters 17–18 | Ismark brings Ireena Kolyana to Lucian | Ismark trusts Lucian, who once served under his father. Lucian's reported family connection to Vargas's wife and townspeople's complaints about Vargas are accounts, not independent findings. After his disguise is exposed, Lucian temporarily allies with the party, then angrily offers payment conditional on the bones' return. |
+| Chapter 19 | The party meets the Martikovs and Rudolph van Richten | Urwin is Ismark's contact, reveals the Society of the Feather and offers the inn as a base. The Martikovs know van Richten, who was disguised as Rictavio. |
+| Chapter 20 | The coffin maker's battle and flight | Tidus objects to the hunter's conditioning of a tiger against Vistani. Nixira kills Ismark during the effort to banish Iban; Ireena witnesses it, turns against the party and alerts the guards. |
+| Chapters 21–22 | The mill and the rescued girl | An injured raven says it followed the carriage and sought refuge; the party debates whether it is an ally. After the fight the party becomes the girl's guardians and administrators of her father's mill. |
+| Chapters 23–24 | Krezk and the abbey | Dimitri distrusts outsiders and is hostile to wolves; he suspects the Abbot of taking bodies, without proof at that point. Esmeralda d'Avenir says she is married to Rudolph van Richten; their relationship is strained. Vermilion and Dorotea are sisters; Dorotea dies after their rescue. |
+| Chapters 25–26 | The werewolf pack captures the party | Zuleika says her husband Emil is imprisoned. Tirium defeats Kiril as Tidus's champion; Tidus becomes alpha. A birthmark confirms to Tidus that Tirium is his son. Nixira promises Anatolia to protect Luca and take him to Luney. |
+| Chapter 26 | Reports of war | The party learns Ireena has gathered allies, Krezk's force died fighting a rat god, and rats have turned against Strahd and captured Mordecai. These are reports of events beyond the party's immediate observation. |
+| Chapter 27 | Allies enter Ravenloft | Ireena wants Strahd dead, Esmeralda seeks his defeat, Tirium seeks power and Zuleika seeks her husband. Their alliance faces Strahd's household and the sealed castle. Ireena rejects Strahd's claim that she is Tatyana. |
+
+*The earlier relationship diagrams and timeline reflect their original chapter coverage; these later events do not rewrite them.*

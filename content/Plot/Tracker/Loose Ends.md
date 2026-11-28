@@ -129,3 +129,16 @@
 - **Creature and house:** The party escaped the summoned creature, which was not shown defeated. The house rose and moved away amid mist and a purple dimensional effect.
 - **White-haired figure:** A figure appeared near the escape and the travelers heard a promise that they would meet again. The figure's identity is unconfirmed.
 - **Tidus's connection:** The children described a young person with a faint connection to Tidus who apparently escaped an earlier party. The relationship is unknown.
+
+## Updates After Chapters 16–27
+
+- **Missing children and apparition:** Ismark reported four children missing over two moons; their fate is not established. Tidus saw an unexplained figure at the raven-shaped tree, resembling himself or possibly his son (Chapter 16).
+- **Church and Vallaki:** Lucian's offered midnight blessing was not shown received. Milivoj joined provisionally but died after becoming a spawn; his sisters' future and medicine remain uncertain (Chapters 17–18). The stolen bones and a missing girl remained unresolved when the party fled; Ireena's estrangement later gives way to an alliance at Ravenloft (Chapters 20, 27).
+- **Malakim:** A feathered apparent guard captured him; Urwin said he was ill and being tended at the inn. Malakim later scouted again, was destroyed at the mill and his body disintegrated. Strahd's black-fire appearance with an unidentified pet does not establish that the pet was Malakim (Chapters 18–22).
+- **Wine and equipment:** A wine shipment for the Blue Water Inn was proposed, not shown completed; van Richten's equipment was discussed (Chapter 19).
+- **Mill and refugees:** The rescued girl was sent toward Vallaki, with her later safety unknown. Rosalín asked for her brother's burial; her family's condition after consuming dream potion without informed consent is unknown (Chapter 23).
+- **Abbey aftermath:** A sealed spirit escaped, Tidus kept a magical scroll unopened, and the fallen abbot disappeared. Their later fates remain unknown (Chapter 24).
+- **Bridge losses:** Possessions vanished, Sabú was swallowed, and Nariz's condition after the fighting is unknown. Héctor's later fate is also unknown (Chapter 25).
+- **Invitation:** A voice promised a carriage and castle invitation after the bridge fight (Chapter 25); an invitation glowed and opened Ravenloft's gate in Chapter 27. The carriage's arrival is not shown.
+- **War and allies:** Emil is reported imprisoned; the rats reportedly captured Mordenkainen, called Mordecai in the chapters. Alliances and the battlefield's outcome remain uncertain (Chapters 26–27).
+- **Ravenloft dangers:** A barrier seals the gate while battlefield dead rise outside. A powder barrel remains unexploded beneath a giant spider, skeletons block another route, and Nixira and Zuleika face Strahd's general (Chapter 27).
