@@ -49,4 +49,9 @@ Only mission-level objectives still in progress belong here.
 - **Tome and relics:** The Tome of Strahd was recovered at the werewolf altar, cursing Zacarías (Chapter 26). The abbot's leads include Marcovia's bones in Ravenloft, the Black Skull, Strahd's tomb and a blood-associated temple; Marcovia's sword can wound Strahd but is not the Sun Sword (Chapter 24).
 - **Werewolf den:** The captives survived the trial and Tirium defeated Kiril as Tidus's champion; Tidus became alpha (Chapter 26). Equipment was distributed in the den and some was recovered; a complete recovery is not established. Tidus promised to look for Emil, reported imprisoned.
 - **Luca:** Nixira promised Anatolia to protect Luca and take him to Luni; completion is not shown (Chapter 26).
-- **Ravenloft:** After battle outside, the party entered the sealed castle to confront Strahd. Zuleika seeks her husband, the chapel treasure remains guarded, and the separated companions must survive and reunite. Nixira faces the general with swords at her neck (Chapter 27).
+- **Ravenloft:** After battle outside, the party entered the sealed castle to confront Strahd. Zuleika seeks her husband Emil, the chapel treasure remains guarded, and the separated companions must survive and reunite. Nixira and Zuleika face Strahd's general Rahadin, who holds swords at Nixira's neck (Chapter 27).
+
+## Update After Chapter 28 — The House Offers No Hospitality
+
+- **Ravenloft and Emil:** Nixira and Zuleika escaped Rahadin, then separated. Zuleika passed the chapel guardian's trial, obtained a sacred blade and moved toward Strahd, while still seeking Emil. Strahd and Rahadin remain alive; the confrontation continues.
+- **Separated companions:** Tidus and allies fight Rahadin; Tirium and Esmeralda face dangers near the skull room, and Zacarías encounters a witch in the kitchen. The group has not fully reunited.

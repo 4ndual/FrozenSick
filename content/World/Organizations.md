@@ -196,4 +196,18 @@ The pack assaulted the hunter's tower, suffered heavy losses and took the party 
 
 **Chapter(s):** 26–27
 
-Strahd's household includes a steward, a general and castle guardians serving the von Zarovich line. The alliance against Strahd is uneasy: Ireena wants him dead, Esmeralda seeks his defeat, Tirium seeks power, and Zuleika seeks her husband. Their allies fought outside Ravenloft as the castle party entered; the dead began to rise after the gate closed.
+Strahd's household includes a steward, a general and castle guardians serving the von Zarovich line. Observed defenders include young red dragons, gargoyles, animated armor and a witch, though their individual loyalties and exact hierarchy are not fully established. The alliance against Strahd is uneasy: Ireena wants him dead, Esmeralda seeks the killing blow, Tirium seeks power, and Zuleika seeks her husband. The castle strike force became separated inside; its allies fought outside Ravenloft, where the dead began to rise after the gate closed. The external battle's outcome is unknown.
+
+## Chapter 28 — The House Offers No Hospitality
+
+### The Guardian's Forgotten Order
+
+Zuleika recognized the chapel's spectral guardian as a long-forgotten hero who opposed Strahd and belonged to an order that valued sacrifice for the people. He tested her and yielded the key to the sacred blade after accepting her answer.
+
+### The Martikovs and the Castle Party
+
+A mangled raven brought Zuleika a note in Martikov's handwriting urging her to sacrifice herself. The message establishes contact but does not explain its sender's intent. Zuleika took the blade and sought Strahd; her search for Emil continued.
+
+### Ravenloft's Defenders
+
+Rahadin, Strahd's general, fought Tidus and his allies while undead and witches threatened other members of the divided party. Both Rahadin and Strahd remained alive.

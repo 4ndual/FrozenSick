@@ -38,3 +38,7 @@
 | **Moon trial and Kiril** | The captives survived the trial; Tirium defeated Kiril as champion, making Tidus alpha. Emil remains reportedly imprisoned. | Ch.26 |
 | **Tome of Strahd** | Recovered at Mother Night's altar; taking it cursed Zacarías. | Ch.26 |
 | **Ravenloft witch** | Tidus killed the witch who controlled Tirium. Strahd and the chapel guardian remain undefeated. | Ch.27 |
+| **Chapel guardian's trial** | Zuleika answered that she would die for love; the guardian accepted her answer, gave her the key and disintegrated. She opened the chest and claimed its sacred blade; Strahd remains alive. | Ch.28 |
+| **Dining-room barrier and illusion** | A second powder barrel destroyed the barred door and exposed the apparent feast and companions' heads as a deception. | Ch.28 |
+| **Wall-born undead** | Nixira destroyed the four undead that emerged near the dining room; other castle defenders remain. | Ch.28 |
+| **First spectral-spear curse** | Ireena removed the curse draining Tirium, but the defenders inflicted it again. | Ch.28 |

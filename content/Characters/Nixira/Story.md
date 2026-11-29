@@ -143,4 +143,14 @@ Survived the moon trial after Tidus chose to put himself in danger rather than l
 
 ## Chapter 27 — The Castle Divides
 
-Helped fight the shadows at Castle Ravenloft and explored with Zuleika. Her spider familiar scouted the passages before a tentacled creature destroyed it. Persuaded the steward that they were lost invited guests; he guided them to Strahd's general, who crossed two swords at her neck. The confrontation remained unresolved.
+Remembered a Vistani warning that she had the words to open the castle, though she did not know them, and prepared necrotic protection for herself and Tidus. In Ravenloft's garden her radiant attacks exposed murdered guards within the shadows, and she realized light both harmed and attracted the creatures. She later saw four young red dragons bow and make a passage for the guests.
+
+After the castle separated the dinner guests, Nixira fought shadows threatening Esmeralda. Her fire illuminated a jeweled door beyond which she sensed a powerful holy presence; it remained unexplored. With Zuleika she examined two old mechanisms without operating them and sent her spider familiar into flooded passages. It heard an unidentified voice and saw a body in Krezk clothing before a tentacled creature seized it; the voice was not confirmed to be Emil's.
+
+She persuaded a castle servant that she and Zuleika were lost invited guests. He led them to Strahd's general, who crossed two swords at her neck; the confrontation remained unresolved.
+
+## Chapter 28 — The House Offers No Hospitality
+
+Nixira opened a Dimension Door to escape Rahadin with Zuleika. At the gargoyles they separated: Zuleika sought the chapel, while Nixira could not enter consecrated ground. An illusion in the dining room showed Nixira her companions' severed heads, but a gunpowder explosion that opened the door exposed the deception.
+
+She destroyed four undead attackers with magic, but the castle's madness later forced her to cast spells against herself, leaving her stunned at six hit points. Vermilion subsequently gave her a supreme healing potion.

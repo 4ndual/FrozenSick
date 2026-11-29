@@ -128,4 +128,11 @@
 - **The abbot's theory:** His account links Vasilka, a fragment of Tatyana's soul and Strahd's release; the party questioned it. Strahd escaped the abbey using a heart-like magical device whose nature remains unclear (Chapter 24).
 - **Raven Pass:** The naga's body released accumulated damage in an electrical explosion after her death; the mechanism remains unexplained (Chapter 25).
 - **Moon trial warnings:** A voice warned against trusting the children of the seventh circle and said others would come for Nixira in two major moons. Their identities and intentions remain unknown (Chapter 26).
-- **Ravenloft:** Words associated with Nixira and the castle gate remain unexplained. A chapel book lacks pages on rituals of eternity, and a guardian refuses Esmeralda and Zacarías access to its treasure. The overlapping consciousnesses associated with Ireena Kolyana, Vermilion and Tatyana remain unclear; Ireena rejects Strahd's identification of her as Tatyana (Chapter 27).
+- **Ravenloft:** Words associated with Nixira and the castle gate remain unexplained. A chapel book lacks pages on rituals of eternity, and a guardian refuses Esmeralda and Zacarías access to its treasure. Ireena Kolyana and Vermilion began sharing sight and hearing as Tatyana's presence manifested; three consciousnesses were in contact, not physically merged. Ireena rejects Strahd's identification of her as Tatyana (Chapter 27).
+
+## Update After Chapter 28 — The House Offers No Hospitality
+
+- **Two heart signs:** Esmeralda saw a vision of a gigantic beating heart in a tower. Separately, a heart-like red aura pulsed around Strahd after Vermilion's spear was stopped and something cracked. Whether the two are connected, and what cracked, remain unknown.
+- **Martikov's message:** A mangled raven delivered Zuleika a note in Martikov's handwriting urging her to sacrifice herself. Its purpose and the sender's intentions remain unexplained.
+- **Strahd's preparations:** Strahd told Zacarías through Wayne that he had rituals to finish; he later claimed his preparations were complete and his forces were closing around the castle. Their nature and outcome remain uncertain.
+- **The castle's madness:** The castle forced Zacarías and Nixira to cast spells against themselves. Its mechanism and limits remain unknown.

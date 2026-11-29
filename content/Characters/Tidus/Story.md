@@ -166,4 +166,14 @@ In the moon trial, tricked Nixira into taking the last route to safety, acceptin
 
 ## Chapter 27 — The Castle Divides
 
-Entered Castle Ravenloft with the allies as a barrier sealed the gate. Sent his owl to scout, fought shadows and rats, and killed a witch who had compelled Tirium to strike Ireena. Placed a barrel of gunpowder beneath a giant spider; it had not exploded when the session ended. The party remained separated inside the castle.
+Entered Castle Ravenloft with his allies after the long battle. His monocle revealed a barrier sealing the gate and an overwhelming necrotic aura; outside, the battlefield dead rose. In the garden he killed a shadow and overheard an exchange between Shar and Bhaal about a wager, which he interpreted as betrayal; its terms remain unknown.
+
+His owl spotted an unopened chest on a tower. At dinner Tidus resisted an attempt to extract information from his mind. After the castle separated the guests, he protected the poisoned Tirium from rats and attacked an apparent Strahd as the figure strangled Vermilion; it vanished, and its nature remained uncertain. In a damaged tower he heard an unidentified heartbeat and collected rope and gunpowder. He, Zacarías and Esmeralda escaped gargoyles through a secret passage and a trapped garden to a records room.
+
+Tidus killed a witch who had enchanted Tirium into beating Ireena. He placed a barrel of gunpowder beneath a giant spider and warned his companions to clear the stairs; it had not exploded when the chapter ended.
+
+## Chapter 28 — The House Offers No Hospitality
+
+Tidus detonated the barrel beneath the spider, but it survived, and corrosive liquid from its ruptured gland made the tower route dangerous. He found another exit into the cake room, only to retreat from a swarm of rats. With Vermilion, he used a second barrel to blast open a barred dining-room door, breaking the illusion that had shown Nixira their companions' severed heads.
+
+Rahadin confronted Tidus, who escaped his immediate reach in smoke and attacked Strahd. Red magic repelled his first strike; a second wounded Strahd, though the whip recoiled around Tidus's neck and magic hurled him against a wall. Both enemies remained alive.

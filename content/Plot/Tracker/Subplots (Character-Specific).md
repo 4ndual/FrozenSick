@@ -41,3 +41,12 @@ Use the character filter above to review only the active subplot threads for Nix
 - **Zacarías — Dorotea and Malacor:** Lucian's convent lead preceded finding Dorotea at the abbey, where Strahd killed her. Malacor probed Zacarías's thoughts and learned of the Last Drop and Nixira, whom he took for Zacarías's new patron (Chapters 18, 24).
 - **Zacarías — pact and curse:** The Krezk queen bound him to recover Ilia's bones by the full moon or face a warned transformation; its outcome is unknown. Spirits took sight from his right eye at the tower, and the recovered Tome of Strahd left dark branches around his eyes and an uncertain curse (Chapters 23, 25–26).
 - **General — Ravenloft:** The party found Vermilion and Dorotea, assumed guardianship of the mill heir, and gained werewolf allies, but is now divided in Strahd's sealed castle. The confrontation with his general is unresolved (Chapters 22, 24, 26–27).
+
+## Update After Chapter 28 — The House Offers No Hospitality
+
+- **Nixira:** She escaped Rahadin with Zuleika and destroyed four undead, but the castle's madness forced her to cast spells against herself. Vermilion later gave her a supreme healing potion.
+- **Tidus:** He wounded Strahd and fought Rahadin, receiving healing and using a scroll to climb walls. Rahadin remains alive.
+- **Zacarías:** Strahd intercepted his bat familiar Wayne and broke its head, sending a shock through their bond. The castle's madness then forced Zacarías to burn his own face, leaving permanent scars; he found notes and a magic manual.
+- **Vermilion:** Strahd offered her power and a bargain including her sister's recovery. She refused and he wounded her before leaving to find Ireena.
+- **Zuleika:** She passed the guardian's trial by saying she would die for love, claimed the sacred blade and moved toward Strahd. Her search for Emil remains open.
+- **Tirium and Ireena:** Ireena removed the first spectral-spear curse draining Tirium, but it was inflicted again. Tirium fought skeletons and escaped an injurious skull-room trap.

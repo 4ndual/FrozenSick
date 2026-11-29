@@ -236,11 +236,28 @@ Powerful dwarven combatant from House IcePeak. Formed a bond with Tidus during t
 | **Anatolia and Luca** | A changing-faced acquaintance from the Last Drop said a price paid at a dark temple prevents her traveling far from the pack. Her son Luca was born in wolf form; Nixira promised to protect him and take him to Luni. The record does not establish whether she is the Krezk market seller of the same name. | Ch.26 | Anatolia remains near the den; Luca accompanies the party |
 | **Mordecai** | News reaching the party says the rats turned against Strahd and captured the wizard, using his magical power. | Ch.26 | Reported captive; not witnessed by the party |
 | **Ireena Kolyana** | Later gathered allies; at Ravenloft she rejected Strahd's claim that she was Tatyana. Zuleika restored her trapped aura, and Vermilion healed her after the enchanted Tirium struck her. | Ch.27 | Alive inside the castle |
-| **Vermilion** | Fought at the bridge and tower, fell to a golem and was helped back by Esmeralda. At Ravenloft she survived an illusory Strahd's attack, killed three suffering prisoners whose spirits departed, and healed Ireena. | Ch.27 | Alive inside the castle |
+| **Vermilion** | Fought at the bridge and tower, fell to a golem and was helped back by Esmeralda. At Ravenloft she survived an attack by an apparent Strahd whose nature as shadow or illusion remained uncertain, killed three mentally corrupted prisoners whose spirits departed, and healed Ireena. Ireena recognized the prisoners afterward as her soldiers. | Ch.27 | Alive inside the castle |
 | **Esmeralda d'Avenir** | Survived the tower and moon trial, persuaded Bianca to hear the party, and explored Ravenloft with Zacarías. The chapel guardian refused her. | Ch.27 | Alive, exploring the castle |
 | **Zuleika** | Entered Ravenloft seeking her husband, restored Ireena's aura and explored with Nixira. | Ch.27 | With Nixira before Strahd's general; confrontation unresolved |
-| **Strahd von Zarovich** | Wounded at the abbey by Marcovia and Vermilion, he escaped toward his castle. At dinner he demanded help with a ritual to reunite Tatyana's flesh, body and soul; the figure that seized Vermilion proved an illusion. | Ch.27 | Not defeated; immediate whereabouts uncertain |
-| **The chapel guardian** | An armored memory of a hero who challenged Strahd; guards a treasure for someone worthy and refused Esmeralda and Zacarías. | Ch.27 | Still guarding the treasure |
+| **Strahd von Zarovich** | Wounded at the abbey by Marcovia and Vermilion, he escaped toward his castle. At dinner he claimed a treacherous arrow had killed Tatyana and demanded the guests' help with a ritual to restore her. The figure that attacked Vermilion then vanished, and a voice mocked the guests for confusing a shadow with an illusion. | Ch.27 | Not defeated; immediate whereabouts uncertain |
+| **The chapel guardian** | An armored memory of the hero Gustav, who challenged Strahd; he guards a treasure for someone worthy and refused Esmeralda. Zacarías declared his intent to kill Strahd, but the guardian did not answer him. | Ch.27 | Still guarding the treasure |
 | **The steward and Strahd's general** | The deformed steward guided Nixira and Zuleika through Ravenloft to the general, a warrior whose staff separated into four blades. | Ch.27 | General's swords crossed at Nixira's neck; encounter unresolved |
-| **The castle witch** | Controlled Tirium and made him strike Ireena before Tidus killed her with an arrow. | Ch.27 | Dead |
+| **The castle witch** | Controlled Tirium and made him strike Ireena. Tidus killed her with an arrow as she prepared to dominate Tirium again, after the first enchantment broke. | Ch.27 | Dead |
+
+---
+
+## Chapter 28 — The House Offers No Hospitality
+
+| Name | Details | Last Chapter | Status |
+|------|---------|--------------|--------|
+| **Zuleika** | Escaped Rahadin with Nixira, then entered the chapel. A raven delivered a note in Martikov's handwriting urging her to sacrifice herself. The guardian accepted her answer that she would die for love, thinking of Emil, and gave her the key after a warning. She opened the trapped chest and claimed its sacred blade; the chamber lost its sanctity. | Ch.28 | Alive with the blade, seeking Strahd; Emil remains missing |
+| **The chapel guardian** | Tested Zuleika, showed her visions and warned her about the evil love can cause. He left a key to the sword's chest. | Ch.28 | Disintegrated after giving the warning |
+| **Vermilion** | Refused Strahd's offer of power and a bargain involving her sister; he stabbed and wounded her. She later gave Nixira a supreme healing potion and helped establish that Rahadin's heart is inside his body. | Ch.28 | Alive with the castle party |
+| **Esmeralda d'Avenir** | A falling lift crushed her, but an extraordinary intervention returned her soul and rebuilt her body. She lost most of her possessions, acquired a firearm and blade from the treasure room, and was struck by swords despite turning invisible. | Ch.28 | Alive and rearmed, in danger near the skull room |
+| **Tirium / Tyrium** | Fought skeletal defenders and suffered a draining curse from spectral spears. Ireena removed it, but the defenders inflicted it again. Exploding skeletons injured him; a skull-room trap turned his attack against him and pinned him before he escaped. | Ch.28 | Alive and injured; skull-room defenders remain |
+| **Ireena Kolyana** | Removed Tirium's first spectral curse, pursued Strahd through the corrosive hazard, aided her allies against Rahadin and healed Tidus. A swarm of bats later injured her. | Ch.28 | Alive inside the castle |
+| **Strahd von Zarovich** | Told Zacarías through Wayne that he had rituals to finish; later he claimed his preparations were complete. He offered Vermilion power and help recovering her sister, wounded her after she refused, and went looking for Ireena. Tidus wounded him; a red heart-like aura appeared around him. | Ch.28 | Alive; not defeated |
+| **Rahadin** | Strahd's general threatened Nixira and Zuleika, who escaped, and later fought Tidus and his allies. Vermilion and Nixira established that his heart is inside his body. | Ch.28 | Alive and fighting |
+| **Wayne** | Zacarías's bat familiar encountered Strahd while scouting. Strahd broke Wayne's head, and the blow shocked Zacarías through their bond. | Ch.28 | Scouting interrupted |
+| **The castle spider** | Survived Tidus's powder explosion; its ruptured poison gland released corrosive liquid into the tower route. | Ch.28 | Alive; route hazardous |
 

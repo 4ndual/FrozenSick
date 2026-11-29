@@ -510,4 +510,10 @@ The pack's den lies beneath the well at Saint Markovia. It contains an altar of 
 **Type:** Strahd von Zarovich's castle  
 **Chapter(s):** 27
 
-Strahd's invitation opened the gate, but a purple barrier then sealed entry and escape while battlefield dead rose outside. Explored areas include gardens, a dining room with a concealed passage behind the organ, a jeweled chapel, flooded passages, servants' quarters and a temple of the von Zarovich ancestors. A guardian refused Esmeralda and Zacarías access to the chapel's treasure. The party is separated inside; Nixira and Zuleika face Strahd's general, and that confrontation remains unresolved.
+Strahd's invitation opened the bridge and gate, but a purple barrier then sealed entry and escape while battlefield dead rose outside. Explored areas include gardens, an open reception hall, a dining room with a concealed passage behind the organ, a corridor of divine statues, a jeweled chapel, flooded passages, apparent servants' quarters and a temple of the von Zarovich ancestors. Four young red dragons and living gargoyles occupy the castle, and doors can become solid walls. A secret passage leads to an enclosed garden and onward toward the steward's records room. In the stained-glass chapel, a reanimating guardian refused Esmeralda and Zacarías access to guarded treasure; the chapel's old reputation for excluding evil does not establish its present defenses. The party is separated inside; Nixira and Zuleika face Strahd's general, and that confrontation remains unresolved.
+
+### Castle Ravenloft — Chapter 28: The House Offers No Hospitality
+
+Tidus's gunpowder blast failed to kill the giant spider and ruptured its poison gland, leaving corrosive liquid running down the tower. A concealed opening connects the tower to the cake room, where a swarm of rats blocks another route. A second barrel destroyed a barred door and opened a passage to the dining room, exposing its deceptive feast as an illusion.
+
+Esmeralda pulled the lift levers; the larger broke its main mechanism, and the falling lift crushed her before she returned to life. In the chapel, Zuleika passed the guardian's test and retrieved the sacred blade from its chest. The chamber lost its sanctity when the blade was removed.

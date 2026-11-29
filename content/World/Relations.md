@@ -196,6 +196,15 @@ flowchart TD
 | Chapters 23–24 | Krezk and the abbey | Dimitri distrusts outsiders and is hostile to wolves; he suspects the Abbot of taking bodies, without proof at that point. Esmeralda d'Avenir says she is married to Rudolph van Richten; their relationship is strained. Vermilion and Dorotea are sisters; Dorotea dies after their rescue. |
 | Chapters 25–26 | The werewolf pack captures the party | Zuleika says her husband Emil is imprisoned. Tirium defeats Kiril as Tidus's champion; Tidus becomes alpha. A birthmark confirms to Tidus that Tirium is his son. Nixira promises Anatolia to protect Luca and take him to Luney. |
 | Chapter 26 | Reports of war | The party learns Ireena has gathered allies, Krezk's force died fighting a rat god, and rats have turned against Strahd and captured Mordecai. These are reports of events beyond the party's immediate observation. |
-| Chapter 27 | Allies enter Ravenloft | Ireena wants Strahd dead, Esmeralda seeks his defeat, Tirium seeks power and Zuleika seeks her husband. Their alliance faces Strahd's household and the sealed castle. Ireena rejects Strahd's claim that she is Tatyana. |
+| Chapter 27 | Allies enter Ravenloft | Ireena wants Strahd dead, Esmeralda seeks the killing blow, Tirium seeks power and Zuleika seeks her husband Emil. Ireena rejects Strahd's claim that she is Tatyana and resolves to protect Vermilion from becoming another of his dolls. A witch magically compels Tirium to attack Ireena; Tidus kills the witch before she can dominate Tirium again, and Vermilion heals Ireena; Tirium's attack is not a voluntary betrayal. Nixira and Zuleika cooperate inside the sealed castle as the strike force separates. |
 
 *The earlier relationship diagrams and timeline reflect their original chapter coverage; these later events do not rewrite them.*
+
+## Barovia — Relationship Updates, Chapter 28: The House Offers No Hospitality
+
+| When | Event | Relationships formed, strained or changed |
+|------|-------|-------------------------------------------|
+| Chapter 28 | Nixira and Zuleika escape Rahadin | Nixira carries them to the gargoyles by magic. They part because Nixira cannot enter consecrated ground and Zuleika wants to reach the chapel; Zuleika later tries to return when she hears Nixira fighting. |
+| Chapter 28 | Zuleika faces the guardian | The guardian accepts her willingness to die for love of Emil and gives her the key to the sacred blade. A raven brings her a note in Martikov's handwriting urging her to sacrifice herself, without explaining why. Emil's rescue remains unresolved. |
+| Chapter 28 | Strahd approaches Vermilion | Strahd offers her power and a bargain involving her sister if she submits to his ritual. She refuses, and he wounds her before leaving to seek Ireena. |
+| Chapter 28 | Allies fight in the castle | Ireena removes Tirium's first spectral curse, though it is later inflicted again. Vermilion gives Nixira a supreme healing potion, and Ireena heals Tidus during the fight with Rahadin, who remains alive. |

@@ -181,4 +181,12 @@ Solved a moon-phase puzzle during the trial and returned to his body. After the 
 
 ## Chapter 27 — The Castle Divides
 
-At Ravenloft, discovered a hidden opening behind the dining-room organ. The chapel guardian did not accept his offer to claim its guarded treasure. Esmeralda pulled him clear of animated gargoyles and led him through a secret passage; he later read the steward's supply inventory and sent a bat to scout. The party remained divided within the sealed castle.
+At Ravenloft, Ireena gave him Guidance, and he wrote companions' names in his book as a precaution before the dining-room entrance sealed. In the corridor of divine statues, he helped Nixira free Esmeralda from shadows. At the chapel, he volunteered that he was worthy of the guarded treasure, but the guardian did not answer him; an attempt to bring Zuleika there did not immediately reunite them.
+
+With Tidus and Esmeralda, he escaped the gargoyles through a secret passage and a trapped garden to a records room. He read the castle inventory and sent a bat to scout. Warned of Tidus's proposed blast, he hurried downstairs, struck a skeleton archer, avoided another skeleton's spear and withdrew as more undead approached; the archer's destruction was not confirmed.
+
+## Chapter 28 — The House Offers No Hospitality
+
+Zacarías sent his bat Wayne scouting, but Strahd seized the familiar, spoke through their bond and broke Wayne's head, sending a physical shock to Zacarías. Strahd said he knew the party was there and had rituals to finish.
+
+In the kitchen and study, Zacarías found notes and a magic manual. The castle's madness forced him to cast Burning Hands, permanently burning his face. He also found incomplete potion recipes and encountered a witch at the fireplace.

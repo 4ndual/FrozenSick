@@ -141,4 +141,10 @@
 - **Bridge losses:** Possessions vanished, Sabú was swallowed, and Nariz's condition after the fighting is unknown. Héctor's later fate is also unknown (Chapter 25).
 - **Invitation:** A voice promised a carriage and castle invitation after the bridge fight (Chapter 25); an invitation glowed and opened Ravenloft's gate in Chapter 27. The carriage's arrival is not shown.
 - **War and allies:** Emil is reported imprisoned; the rats reportedly captured Mordenkainen, called Mordecai in the chapters. Alliances and the battlefield's outcome remain uncertain (Chapters 26–27).
-- **Ravenloft dangers:** A barrier seals the gate while battlefield dead rise outside. A powder barrel remains unexploded beneath a giant spider, skeletons block another route, and Nixira and Zuleika face Strahd's general (Chapter 27).
+- **Ravenloft dangers:** A barrier seals the gate while battlefield dead rise outside. A powder barrel remains unexploded beneath a giant spider, skeletons block another route, and Nixira and Zuleika face Strahd's general Rahadin, who holds swords at Nixira's neck (Chapter 27).
+
+## Update After Chapter 28 — The House Offers No Hospitality
+
+- **Castle routes:** Tidus detonated the barrel, but the spider survived and its ruptured poison gland left corrosive liquid in the tower. A swarm of rats blocks another route; a second barrel opened the barred dining-room door.
+- **Defenders:** Tirium escaped the skull-room trap, but its two undead remain; mimics still guard the treasure-room approach. Witches and more undead have appeared, including a witch near Zacarías in the kitchen.
+- **Esmeralda's return:** A falling lift crushed Esmeralda. A hand from a dark portal reached for her soul, but another darkness intervened and she returned to life; the powers involved and their intentions remain unknown. She rearmed but remains in danger.

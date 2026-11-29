@@ -222,8 +222,22 @@ At Mother Night's altar, the captives underwent a shared dreamlike trial of indi
 
 The party associated the waters at Raven Pass with forgetting and experienced possessions disappearing during the fight. Esmeralda recounted that an archmage built the hunter's tower, served Strahd, became a lich and challenged him; this is her account.
 
-Zuleika described Ravenloft as serving Strahd, with its passages responding to his attention. In the jeweled chapel, an armored guardian described itself as a memory of an earlier hero who challenged Strahd and guarded treasure for someone worthy of ending him; that history rests on the guardian's account.
+Zuleika recalled that Ravenloft serves Strahd but is not literally part of him, and that he is not omniscient; doors and guardians nevertheless respond to his control. In the garden, the party saw a vision of a young Strahd killing four guards who then appeared as shadows. Radiant light harmed these shadows but also attracted them; this encounter does not establish a rule for all shadows.
+
+In the jeweled chapel, an armored guardian described itself as a memory of an earlier hero who challenged Strahd and guarded treasure for someone worthy of ending him. A remembered legend tells of Gustav wielding a sun god's sword against Strahd and allegedly leaving an unhealable scar; accounts differ on whether their fight occurred in the chapel or on a tower. A servant claimed ancestral service since Ivan the Great, before Barovia's founding; a portrait of Ivan von Zarovich appeared among honored spectral ancestors, but his relationship to Strahd was not established.
 
 ### Reports from Vallaki
 
 Refugee Rosalín described the dead rising, vampire creatures and werewolves attacking Vallaki, and a great creature breaking through. She reported Lucian fighting and suffering a horrific injury; his ultimate fate was not established by her account.
+
+## Barovian Lore — Chapter 28: The House Offers No Hospitality
+
+### The Chapel Guardian's Visions
+
+Touching dragon-carved columns, Zuleika saw King and Queen Zarovich flying dragons during Ravenloft's construction, as the dragons excavated something on the mountainside. After she offered love for Emil as the reason she would sacrifice herself, the guardian showed her visions of a royal wedding, a quarrel involving a Zarovich brother and Rahadin, and a meeting at which Rahadin and a religious figure discussed a spell. At the Amber Temple, a hooded man killed two young women; his identity was not established. The guardian warned her of the evil love can cause and urged her not to let it happen again.
+
+The guardian yielded the key to a chest containing a sacred blade. Zuleika purged demonic spirits from the chest and took the blade; the chapel's sanctity ended when it was removed.
+
+### Ravenloft's Dangers
+
+The castle's madness forced Zacarías and Nixira to cast their own magic against themselves. Esmeralda separately saw a vision of a gigantic beating heart in a tower; a red heart-shaped aura appeared around Strahd when Vermilion attacked him. Whether the two are connected is unknown. Nixira saw Rahadin's heart inside his body during the fight; he remained alive.
